@@ -52,6 +52,11 @@ voi saada opetusta ja vinkkejä.
 *   [Käytännön ohjeita matematiikan olympiajoukkueeseen valitulle](https://drive.google.com/file/d/1WbbNOwm8fK9Hi73BCJVjWdZCOZUuUMT7/view)
      Anne-Maria Ernvall-Hytösen opas olympiajoukkueen jäsenille kilpailujen ja kilpailumatkan
 	 yhteydessä vastaan tulevista asioista.
+*   [Poplarisoitu matikka](https://fiktio.wdfiles.com/local--files/e-kirjat/ksmatematiikka.pdf),
+    Tuomas Korpin matematiikkaa popularisoiva e-kirja.
+    Yli 600-sivuinen kokoelma eritasoisia artikkeleita.
+    Sisältää itseopiskelumateriaalia todistamisesta ja pelien analysoinnista sekä yli sata
+    pulmapähkinää ratkaisuineen.
 
 ## Tehtäviä {id=tehtavat}
 
