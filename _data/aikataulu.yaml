@@ -99,7 +99,14 @@ aikataulu:
   etusivulle: true
   tapahtuma: >-
     Valmennusviikonloppu Päivölässä.
+- pvm: "2.&ndash;4.4. (viikko 13)"
+  alkaa: 2027-04-02
+  paattyy: 2027-04-04
+  etusivulle: true
+  tapahtuma: >-
+    Valmennusviikonloppu Päivölässä.
 - pvm: "6.4."
+  alkaa: 2027-04-06
   tapahtuma: >-
     Pohjois&shy;mainen matematiikka&shy;kilpailu kutsutuille omassa koulussa tai Päivölässä.
   etusivulle: true
@@ -109,6 +116,23 @@ aikataulu:
   tapahtuma: >-
     [Euroopan tyttöjen matematiikka&shy;olympialaiset <abbr>EGMO</abbr>](https://egmo2027.matematika.hr/)
     Šibenikissä, Kroatiassa
+- pvm: "23.&ndash;29.4."
+  alkaa: 2027-04-23
+  paattyy: 2027-04-29
+  tapahtuma: >-
+    [Eurooppalaiset matematiikka&shy;olympialaiset <abbr>EMO</abbr>](https://emo2027.com/) Pristinassa, Kosovossa
+- pvm: "noin 14.&ndash;20.5. (viikko 19)"
+  alkaa: 2027-05-14
+  paattyy: 2027-05-20
+  etusivulle: true
+  tapahtuma: >-
+    Matematiikka&shy;olympia&shy;joukkueen valinta- ja valmennus&shy;leiri Päivölässä.
+- pvm: "28.&ndash;30.5. (viikko 21)"
+  alkaa: 2027-05-28
+  paattyy: 2027-05-30
+  etusivulle: true
+  tapahtuma: >-
+    Valmennusviikonloppu Päivölässä.
 - pvm: "2027"
   tapahtuma: "Kesä"
   otsikko: true
