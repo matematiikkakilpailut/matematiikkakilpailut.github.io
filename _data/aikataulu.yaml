@@ -70,13 +70,14 @@ aikataulu:
   ilmo: https://paivola.fi/kurssit/matematiikkakilpailuvalmennus-2026-vk-50
   alkaa: 2026-12-11
   paattyy: 2026-12-13
-  etusivulle: true
   tapahtuma: >-
     Valmennusviikonloppu Päivölässä.
-- pvm: "20.12."
-  alkaa: 2026-12-20
+- pvm: "19.12."
+  alkaa: 2026-12-19
+  etusivulle: true
+  lisaa: /valmennus/
   tapahtuma: >-
-    [Laskuharjoitukset](/valmennus/) Discordissa.
+    [Laskuharjoitukset](/valmennus/) Discordissa klo 18.00.
 - pvm: "2027"
   tapahtuma: "Kevät"
   otsikko: true

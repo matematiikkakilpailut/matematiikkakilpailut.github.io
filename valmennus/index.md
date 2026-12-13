@@ -45,8 +45,9 @@ haasteita eikä kirjeiden ympärille päässyt muodostumaan yhteisöä.
   mikä jää epäselväksi!
 {.mk-luettelo}
 
-Ensimmäiset lasku&shy;harjoitukset pidetään lauantaina 5.12.2026 klo 18.00,
-sen jälkeen kahden viikon välein sunnuntaisin.
+Ensimmäiset lasku&shy;harjoitukset pidetään lauantaina 5.12.2026 klo 18.00
+ja seuraavat lauantaina 19.12.2026 klo 18.00,
+jatkossa kahden viikon välein.
 
 Kerro meille, mikä toimii ja mikä ei&nbsp;&ndash; kehitämme
 lasku&shy;harjoituksia palautteen perusteella.
