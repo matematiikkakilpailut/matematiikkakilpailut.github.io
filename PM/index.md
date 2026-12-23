@@ -29,7 +29,10 @@ Suomen enintään 20 edustajaa Pohjoismaiseen matematiikkakilpailuun
 valitaan olympiavalmennukseen osallistuvien ja Lukion
 matematiikkakilpailussa menestyneiden joukosta. Valittuihin ja heidän
 kouluihinsa otetaan yhteyttä kirjeitse tai sähköposteitse joitakin
-vikkoja ennen kilpailua. Kilpailu on yksi tärkeä näyttö, kun valitaan
+viikkoja ennen kilpailua. Kilpailu on tarkoitettu niille, jotka voisivat
+edustaa Suomea saman vuoden matematiikkaolympialaisissa; katso
+[Kuka saa osallistua?](/kilpailut/#osallistumisoikeus)
+Kilpailu on yksi tärkeä näyttö, kun valitaan
 joukkuetta kesän kansainvälisiin matematiikkaolympialaisiin ja
 henkilöitä huhti-toukokuuss pidettävälle joukkeen valinta- ja valmennusviikolle.
 

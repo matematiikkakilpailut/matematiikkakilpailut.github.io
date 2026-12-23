@@ -683,7 +683,7 @@ main figcaption {
 
 .mk-maaritelmat {
   display: grid;
-  grid-template-columns: minmax(11rem, 2fr) 3fr;
+  grid-template-columns: minmax(11rem, min(18rem, 40%)) minmax(0, var(--mk-palsta));
   margin: 0;
 
   dt, dd {
@@ -692,6 +692,8 @@ main figcaption {
     margin: 0;
     &:last-of-type { border-bottom: 0; }
   }
+
+  dd ul { padding-left: 1.25rem; margin-bottom: .5rem; }
 
   dt {
     font-weight: 700;

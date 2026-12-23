@@ -45,6 +45,11 @@ materiaalia.
 Matematiikkaolympialaisten kulkua valottaa myös kilpailijoille tarkoitettu
 [käytännön opas](https://drive.google.com/file/d/1WbbNOwm8fK9Hi73BCJVjWdZCOZUuUMT7/view).
 
+Kilpailijan syntymäpäivä saa olla aikaisintaan 1. heinäkuuta
+20 vuotta ennen kilpailuvuotta, ja hänen täytyy olla ollut koululainen vielä
+edeltävän vuoden joulukuussa. Myös kansalaisuudesta ja asuinmaasta on sääntöjä:
+katso [Kuka saa osallistua?](/kilpailut/#osallistumisoikeus)
+
 ## Tehtävät ja ratkaisut
 
 Vuosien 1959-1974 tehtävät ja ratkaisut ovat (vaikeasti) saatavilla

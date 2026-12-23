@@ -32,7 +32,7 @@
       [MAOLin kilpailu](https://maol.fi/neljan-tieteen-kisat/) ja miten pääset siihen mukaan.
         - Kysy sama kysymys [Kenguru-kilpailusta](https://kengurukilpailu.fi/),
           jossa on sarjoja myös nuoremmille, ja (jos olet sopivalla luokalla)
-      [seiskaluokkalaisten kilpailusta](/seiskat/) ja [MatCupista](https://matcup.edublogs.org/).
+      [seiskaluokkalaisten kilpailusta](/seiskat/) ja [MatCupista](https://matcup.fi/fi/).
     - Tule mukaan valmennusviikonloppuihin ja ratkaise kotitehtäviä
       (katso kohtaa "Miten pääsee mukaan?").
     - Pohjoismaiseen matematiikkakilpailuun lähetetään kutsu niille, jotka ovat menestyneet
@@ -41,6 +41,27 @@
       EGMO-kilpailuun.
     - Valmennuksessa ja alemman tason kilpaluissa parhaiten menestyneille tulee kutsu
       valintaviikolle, jossa järjestetään kokeita ja valitaan IMO-joukkue.
+
+- id: "kelpoisuus"
+  question: "Kuka saa edustaa Suomea kansainvälisissä kilpailuissa?"
+  answer: |
+    Valmennukseen saa tulla kuka tahansa koululainen, mutta kilpailuilla on omat
+    ikä-, opiskelu- ja kansalaisuussääntönsä. Tärkeimmät ovat IMO:n säännöt,
+    joita useimmat muutkin kilpailut seuraavat:
+
+    - **Ikä:** 20-vuotissyntymäpäiväsi saa olla aikaisintaan 1.7. kilpaluvuonna.
+       Esimerkiksi vuoden 2027 IMO:on kelpaavat 1.7.2007
+      tai myöhemmin syntyneet.
+    - **Opiskelu:** olet ollut päätoiminen perus- tai toisen asteen opiskelija
+      vielä kilpailua edeltävän vuoden joulukuun 1. päivänä tai sen jälkeen.
+      Kilpailuvuoden keväällä ylioppilaaksi valmistuminen ei siis  siis estä osallistumista.
+    - **Maa:** olet Suomen kansalainen tai asut Suomessa pitkäaikaisesti ja
+      käyt täällä koulua.
+
+    EGMOssa syntymäpäiväraja on kolme kuukautta aikaisempi (vuoden 2027
+    kilpailuun kelpaavat 2.4.2007 tai myöhemmin syntyneet), ja kilpailu on
+    tarkoitettu tytöille, naisille ja muunsukupuolisille. Tarkemmat säännöt
+    kilpailuittain ovat [kilpailusivulla](/kilpailut/#osallistumisoikeus).
 
 - id: "materiaali"
   question: "Mitä teoriaa kannattaa opiskella?"

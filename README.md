@@ -131,6 +131,11 @@ mitalisaldo) on käsin ylläpidetty: vaihda otsikko, tulosteksti ja
 uutislinkki tuoreimpaan tulokseen kilpailukauden jälkeen, muuten sivu
 jää mainostamaan edellisvuoden tulosta.
 
+Saman sivun osiossa "Kuka saa osallistua?" ja etusivun UKK-kohdassa
+"Kuka saa edustaa Suomea kansainvälisissä kilpailuissa?" (`_data/faq.yaml`)
+on esimerkkivuosia (kilpailuvuosi ja syntymäpäiväraja). Päivitä ne vuosittain
+ja tarkista samalla, etteivät kilpailujen säännöt ole muuttuneet.
+
 ## Google Drive -PDF:t
 
 Isot PDF-tiedostot (valmennuskirjeet, tehtäväsarjat, kirjallisuus ym.)

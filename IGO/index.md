@@ -7,18 +7,23 @@ eleventyNavigation:
   parentKey: /kilpailut/
 description: >-
   IGO on kansainvälinen geometriakilpailu, jossa on neljä sarjaa 7.-luokkalaisista lukiolaisiin.
-  Suomalaiset osallistuvat syksyisin etänä - katso menneet kilpailut ja miten hakea mukaan.
+  Suomi osallistui kilpailuun joinakin vuosina. Sivulla on aiempien kilpailujen tehtäviä,
+  ratkaisuja ja Suomen tuloksia.
 ---
 
 ## Yleistä
 
-[Iranin geometriakilpailussa](https://igo-official.ir) mitellään nimensä mukaisesti geometrian taidoista. Kukin osallistujamaa ottaa osaa omasta maasta käsin ja kilpailun yhtenä tavoitteena onkin lisätä geometriasta pitävien keskinäistä kommunikointia sekä kotimaissa että kansainvälisesti. Kilpailu järjestettiin ensimmäisen kerran vuonna 2014 ja Suomi on ottanut siihen osaa vuodesta 2017 lähtien. 
+Suomi osallistui Iranin geometriakilpailuun joinakin vuosina. Tälle sivulle on
+koottu näiden vuosien tehtävät, ratkaisut ja tulokset.
+
+[Iranin geometriakilpailu](https://igo-official.com/?lang=en) on nimensä
+mukaisesti geometrian taitojen mittelö. Kilpailu järjestettiin ensimmäisen
+kerran vuonna 2014, ja Suomi on ottanut osaa joinakin vuosina.
 
 Iranin geometriakilpailussa on tarjolla on neljä sarjaa: perustaso 7.-ja 8.-luokkalaisille, keskitaso 9.-luokkalaisille ja lukion ensimmäisen vuoden oppilaille, vaativa taso lukion 2. ja 3. luokan oppilaille sekä avoin sarja. Kilpailu tarjoaakin etenkin nuorimmille kilpailijoille hyvän mahdollisuuden ensimmäisiin kosketuksiin kansainvälisiin kilpailuihin. Kukin osallistujamaa voi osallistua kilpailuun niin monella kilpailijalla kuin haluaa, mutta vain neljä kilpailijaa/sarja otetaan huomioon virallisissa tuloksissa.
 
-Syksyisin pidettävään kilpailuun kutsutaan Suomessa edellisenä keväänä ja kesänä aktiivisia ja menestyneitä valmennettavia luokka-asteet huomioiden. Kutsuttavien ja osallistujien määrä vaihtelee vuosittain muun muassa ratkaisuiden tarkistamiseen käytössä olevista resursseista riippuen. Mikäli olet kiinnostunut ottamaan osaan kilpailuun, mutta et ole saanut kutsua, niin kysythän vapaista paikoista Lauri Hallilalta (laurihallila@gmail.com). Etenkin perustasosta saattaa löytyä vapaita paikkoja.
 
-Lisätietoa kilpailusta löytyy yllä mainitulta [kotisivulta](https://igo-official.ir). Kysymyksiä voi myös esittää Lauri Hallilalle.
+Lisätietoa kilpailusta löytyy yllä mainitulta [kotisivulta](https://igo-official.com/?lang=en).
 
 ## Menneet kilpailut
 

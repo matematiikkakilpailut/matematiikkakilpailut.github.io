@@ -10,8 +10,9 @@ ingressi: >-
   ylemmillä tasoilla joukkue valitaan valmennuksessa.
 description: >-
   Suomalaisia ja kansainvälisiä matematiikkakilpailuja: MAOLin kilpailu, Pythagoraan polku,
-  Iranin geometriakilpailu, Pohjoismainen kilpailu, Baltian tie, Euroopan tyttöjen
-  matematiikkaolympialaiet ja Kansainväliset matematiikkaolympialaiset.
+  Pohjoismainen kilpailu, Baltian tie, Euroopan tyttöjen matematiikkaolympialaiset,
+  Eurooppalaiset matematiikkaolympialaiset ja Kansainväliset matematiikkaolympialaiset
+  sekä kilpailujen ikä- ja muut osallistumissäännöt.
 ---
 
 
@@ -41,6 +42,14 @@ Huippu&shy;taso {.ylaotsikko}
 EGMO on perustettu vuonna 2011 korjaamaan olympialaisten suku&shy;puolten
 epä&shy;tasa&shy;painoa. Kaksi&shy;päiväinen kilpailu, joka noudattaa IMO:n muotoja.
 
+## [Eurooppalaiset matematiikka&shy;olympialaiset (EMO)](https://emo2027.com/)
+
+Huippu&shy;taso {.ylaotsikko}
+
+Vuonna 2026 aloitettu Euroopan maiden kilpailu, joka noudattaa IMO:n muotoja:
+kuuden hengen joukkueet ja kaksi koe&shy;päivää. Ensimmäinen kilpailu pidettiin
+Vilnassa, ja Suomi oli mukana.
+
 ## [Baltian tie](/Baltian_tie/)
 
 Joukkue&shy;kilpailu {.ylaotsikko}
@@ -56,14 +65,6 @@ Koti&shy;rata&shy;kilpailu {.ylaotsikko}
 Vaikeampi kuin MAOL, helpompi kuin IMO. Kilpailuun valitaan noin&nbsp;20
 valmennettavaa, ja tuloksilla on suurehko merkitys IMO-joukkuetta valittaessa.
 Neli&shy;tuntinen koe omassa koulussa.
-
-## [Iranin geometria&shy;kilpailu](/IGO/)
-
-Kansain&shy;välinen {.ylaotsikko}
-
-IGO:n tehtävät koostuvat geometriasta. Kilpailussa on kolme luokka-asteisiin
-perustuvaa sarjaa sekä avoin sarja. Hyvä tapa aloittaa kansain&shy;välinen
-kilpailu-ura. Järjestetään joka osallistuja&shy;maassa paikallisesti.
 
 ## [Pythagoraan polku](/pythagoras/)
 
@@ -81,9 +82,93 @@ Suomen kansallinen matematiikka&shy;kilpailu. Lukion kilpailu jakautuu avoimeen
 sarjaan sekä perus&shy;sarjaan; perus&shy;koululaisilla on oma kilpailunsa. Luetelluista
 kilpailuista selkeästi helpoin.
 
+## Kuka saa osallistua? {.artikkeli #osallistumisoikeus}
+
+Valmennukseen saa tulla kuka tahansa koululainen, mutta kansain&shy;välisten
+kilpailujen joukkueisiin voidaan valita vain kilpailun sääntöjen mukaan
+osallistumis&shy;kelpoisia. Säännöt ovat kilpailujen omia, useimmat niistä
+seuraavat IMO:n sääntöjä ja saattavat vaihtua vuosittain. 
+Seuraava on tiivistelmä, mutta viralliset säännöt ratkaisevat.
+Jos olet epävarma omasta tilanteestasi, ota yhteyttä.
+
+<dl class="mk-maaritelmat">
+  <dt>IMO</dt>
+  <dd>
+    <ul>
+      <li><strong>Ikä:</strong> kilpailija on syntynyt aikaisintaan 1.7. sinä
+        vuonna, joka on 20 vuotta ennen kilpailu&shy;vuotta. Esimerkiksi vuoden 2027
+        kilpailuun kelpaavat 1.7.2007 tai myöhemmin syntyneet.</li>
+      <li><strong>Opiskelu:</strong> kilpailija on ollut pää&shy;toiminen perus- tai
+        toisen asteen opiskelija vielä kilpailua edeltävän vuoden joulukuun
+        1.&nbsp;päivänä tai sen jälkeen. Kilpailu&shy;vuoden keväällä valmistuva saa
+        siis osallistua, edellisenä keväänä valmistunut ei.</li>
+      <li><strong>Maa:</strong> joukkueen jäsenet ovat yleensä maan kansalaisia.
+        Muun maan kansalainen voi edustaa Suomea, jos hän asuu täällä
+        pitkä&shy;aikaisesti muusta syystä kuin kilpailun takia, on käynyt täällä
+        koulua jo vähintään yhden kokonaisen luku&shy;vuoden ja opiskelee täällä
+        yhteensä vähintään kaksi vuotta ennen toisen asteen päättymistä.
+        Samana vuonna saa osallistua vain yhden maan valinta&shy;prosessiin.</li>
+    </ul>
+    <a href="https://www.imo-official.org/regulations/">IMO:n säännöt</a>, kohta 2.2.
+  </dd>
+
+  <dt>EGMO</dt>
+  <dd>Kilpailija on tyttö, nainen tai muun&shy;suku&shy;puolinen; tämä koskee myös
+    trans&shy;tyttöjä ja &#8209;naisia. Syntymä&shy;päivän raja on aikaisempi kuin IMO:ssa:
+    kilpailija on syntynyt alle 20 vuotta ennen kilpailu&shy;vuoden huhtikuun
+    1.&nbsp;päivää, eli esimerkiksi vuoden 2027 kilpailuun kelpaavat 2.4.2007 tai
+    myöhemmin syntyneet. Opiskelu&shy;sääntö on sama kuin IMO:ssa. Kilpailija
+    yleensä asuu ja käy koulua edustamassaan maassa; kansalaisuutta säännöt
+    eivät edellytä, kunhan maassa asumiselle on aito syy.
+    <a href="https://www.egmo.org/regulations/general/">EGMOn säännöt</a>,
+    kohdat 2.2 ja 2.4.</dd>
+
+  <dt>EMO</dt>
+  <dd>Samat ikä- ja opiskelu&shy;säännöt kuin IMO:ssa. Kilpailijat ovat yleensä
+    edustamansa maan kansalaisia tai siellä pitkään asuneita.
+    <a href="https://emo2027.com/regulations/">EMO:n säännöt</a>, kohta 3.4.</dd>
+
+  <dt>Pohjois&shy;mainen matematiikka&shy;kilpailu</dt>
+  <dd>Tarkoitettu niille, jotka voisivat edustaa maataan saman vuoden IMO:ssa.
+    <a href="/PM/nmcrules.html">Kilpailun säännöt</a>, kohta 3.</dd>
+
+  <dt>Baltian tie</dt>
+  <dd>Kilpailijat ovat koululaisia
+    (<span lang="en">secondary school students</span>) tai seuraavan vuoden
+    IMO-ehdokkaita, eivätkä he saa olla kirjoilla yliopistossa.
+    Säännöt vahvistetaan vuosittain; ks.
+    esimerkiksi <a href="https://bw2024.olympiaadid.ut.ee/regulations">vuoden
+    2024 säännöt</a>.</dd>
+
+  <dt>European Mathematical Cup</dt>
+  <dd>Osallistua saa, jos on kelpoinen seuraavaan IMO:on. Juniori&shy;sarjaan
+    pääsee, jos on kilpailu&shy;päivänä alle 17-vuotias eikä ole vielä osallistunut
+    IMO:on.
+    <a href="https://emc.mnm.hr/competition/rules-of-emc-for-participants/">EMC:n
+    säännöt</a>.</dd>
+
+  <dt>Kotimaiset kilpailut</dt>
+  <dd>Sarja määräytyy yleensä luokka-asteen mukaan; katso kunkin kilpailun omat
+    ohjeet.</dd>
+</dl>
+
 ## Muita kilpailuja {.artikkeli .mk-ylaotsikko .mk-ylaotsikko--vaimea}
 
 <dl class="mk-maaritelmat">
+  <dt><a href="https://emc.mnm.hr/">European Mathematical Cup (EMC)</a></dt>
+  <dd>Kroatiasta käsin järjestettävä kilpailu, johon osallistutaan omassa maassa.
+    Suomessa kilpailu pidetään joulukuun valmennus&shy;viikon&shy;lopun yhteydessä.
+    Juniori- ja seniori&shy;sarja.</dd>
+
+  <dt><a href="/IGO/">Iranin geometria&shy;kilpailu (IGO)</a></dt>
+  <dd>Geometria&shy;kilpailu, johon Suomi osallistui joinakin vuosina. Sivulla on
+    niiden vuosien tehtäviä ja tuloksia.</dd>
+
+  <dt>Romanian Master of Mathematics (RMM)</dt>
+  <dd>Kova&shy;tasoinen kutsu&shy;kilpailu Bukarestissa. Suomalaisia osallistui
+    joinakin vuosina Pohjois&shy;maiden yhteis&shy;joukkueessa
+    (<a href="/uutiset/2024-03-28-RMM-hopeaa.html">hopeaa 2024</a>).</dd>
+
   <dt><a href="https://www.mayk.fi/kenguru">Kenguru</a></dt>
   <dd>Miljoonia osallistujia viidessä sarjassa alakoulusta lukioon. Maaliskuun
     kolmas torstai; opettaja ilmoittaa koulun mukaan.</dd>
@@ -91,7 +176,7 @@ kilpailuista selkeästi helpoin.
   <dt><a href="/seiskat/">Seitsemäs&shy;luokkalaisten alueellinen kilpailu</a></dt>
   <dd>Järjestetään Helsingissä, Oulussa, Turussa ja Sata&shy;kunnassa.</dd>
 
-  <dt><a href="https://matcup.edublogs.org/">MatCup</a></dt>
+  <dt><a href="https://matcup.fi/fi/">MatCup</a></dt>
   <dd>Pohjois&shy;mainen kilpailu, johon Suomessa osallistuvat kahdeksas&shy;luokkalaiset.</dd>
 
   <dt><a href="https://web.archive.org/web/20220925084909/https://www.matikkamankkaa.fi/matikkamestari/">Matikkamestari</a></dt>
