@@ -155,19 +155,33 @@ Jos olet epävarma omasta tilanteestasi, ota yhteyttä.
 ## Muita kilpailuja {.artikkeli .mk-ylaotsikko .mk-ylaotsikko--vaimea}
 
 <dl class="mk-maaritelmat">
-  <dt><a href="https://emc.mnm.hr/">European Mathematical Cup (EMC)</a></dt>
+  <dt lang="en"><a href="https://emc.mnm.hr/">European Mathematical Cup (<abbr>EMC</abbr>)</a></dt>
   <dd>Kroatiasta käsin järjestettävä kilpailu, johon osallistutaan omassa maassa.
     Suomessa kilpailu pidetään joulukuun valmennus&shy;viikon&shy;lopun yhteydessä.
     Juniori- ja seniori&shy;sarja.</dd>
 
-  <dt><a href="/IGO/">Iranin geometria&shy;kilpailu (IGO)</a></dt>
+  <dt><a href="/IGO/">Iranin geometria&shy;kilpailu (<abbr>IGO</abbr>)</a></dt>
   <dd>Geometria&shy;kilpailu, johon Suomi osallistui joinakin vuosina. Sivulla on
     niiden vuosien tehtäviä ja tuloksia.</dd>
 
-  <dt>Romanian Master of Mathematics (RMM)</dt>
+  <dt lang="en"><a href="https://math.olympiaadid.ut.ee/eng/html/index.php?id=nbmo">Nordic-Baltic Mathematical Olympiad (<abbr>NBMO</abbr>)</a></dt>
+  <dd>Pohjois&shy;maiden ja Baltian maiden yksilö&shy;kilpailu, joka pidettiin
+    ensimmäisen kerran joulu&shy;kuussa 2026 Tanskan Sorøssä yhteisen
+    valmennus&shy;leirin yhteydessä. Kustakin maasta on enintään viisi kilpailijaa,
+    ja kumpanakin kahdesta koe&shy;päivästä ratkaistaan kolme tehtävää IMO:n tapaan.
+    Ensimmäisestä kilpailusta Suomeen tuli yksi kulta ja yksi pronssi.</dd>
+
+  <dt lang="en">Romanian Master of Mathematics (<abbr>RMM</abbr>)</dt>
   <dd>Kova&shy;tasoinen kutsu&shy;kilpailu Bukarestissa. Suomalaisia osallistui
     joinakin vuosina Pohjois&shy;maiden yhteis&shy;joukkueessa
     (<a href="/uutiset/2024-03-28-RMM-hopeaa.html">hopeaa 2024</a>).</dd>
+
+  <dt lang="en"><a href="https://mathelots.global/usemo-2026/">US Ersatz Math Olympiad (<abbr>USEMO</abbr>)</a></dt>
+  <dd>Yhdys&shy;valtalainen verkko&shy;kilpailu, joka on muodoltaan ja vaikeudeltaan
+    IMO:n kaltainen: kahtena päivänä kolme todistus&shy;tehtävää, aikaa neljä ja
+    puoli tuntia. Avoin ylä&shy;koulu- ja lukio&shy;ikäisille kaikista maista, ja
+    siihen osallistutaan kotoa käsin loka&shy;kuussa
+    (<a href="/uutiset/2026-10-04-usemo-2026.html">uutinen 2026</a>).</dd>
 
   <dt><a href="https://www.mayk.fi/kenguru">Kenguru</a></dt>
   <dd>Miljoonia osallistujia viidessä sarjassa alakoulusta lukioon. Maaliskuun
@@ -183,8 +197,8 @@ Jos olet epävarma omasta tilanteestasi, ota yhteyttä.
   <dd>Kilpailu Espoon koulujen kuudes&shy;luokkalaisille, järjestettiin vuosina
     2011&ndash;2021.</dd>
 
-  <dt>Mattetäphlan</dt>
-  <dd><a href="https://www.teknologforeningen.fi/">Teknolog&shy;föreningenin</a>
+  <dt lang="sv">Mattetäphlan</dt>
+  <dd><a lang="sv" href="https://www.teknologforeningen.fi/">Teknolog&shy;föreningenin</a>
     järjestämä kilpailu ruotsin&shy;kielisten lukioiden abeille. Alku&shy;kilpailu omassa
     koulussa, loppu&shy;kilpailu Otaniemessä.</dd>
 
