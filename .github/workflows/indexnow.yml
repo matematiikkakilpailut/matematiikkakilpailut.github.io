@@ -1,0 +1,45 @@
+name: IndexNow
+
+on:
+  push:
+    branches: [master]
+
+permissions: {}
+
+jobs:
+  notify:
+    if: ${{ !github.event.created }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      checks: read
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Wait for Cloudflare Pages to deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for _ in $(seq 60); do
+            conclusion=$(gh api "repos/$GH_REPO/commits/$GITHUB_SHA/check-runs?check_name=Cloudflare%20Pages" --jq '.check_runs[0].conclusion // empty')
+            case "$conclusion" in
+              success) exit 0 ;;
+              "") sleep 15 ;;
+              *) echo "::error::Cloudflare Pages: $conclusion"; exit 1 ;;
+            esac
+          done
+          echo "::error::Cloudflare Pages did not finish in time"
+          exit 1
+      - name: Submit changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: node ci/indexnow.js "$BEFORE" --laheta

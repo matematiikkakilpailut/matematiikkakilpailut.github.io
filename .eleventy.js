@@ -216,6 +216,7 @@ export default function (eleventyConfig) {
     "*.png",
     "*.pdf",
     "BingSiteAuth.xml",
+    "86129da704918c1203d50d371cd2e3bf.txt",
     "feed.xsl",
     "CNAME",
     "seiskat/manifest.json",
