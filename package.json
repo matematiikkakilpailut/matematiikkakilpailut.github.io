@@ -5,7 +5,7 @@
   "description": "Suomen matematiikan olympiavalmennuksen sivusto",
   "main": "index.js",
   "scripts": {
-    "test": "eleventy --output=_test-site && node test/check-links.js",
+    "test": "eleventy --output=_test-site && node test/check-links.js && node --test test/*.test.js",
     "serve": "eleventy --serve",
     "build": "eleventy"
   },

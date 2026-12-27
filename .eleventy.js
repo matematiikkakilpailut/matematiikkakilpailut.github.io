@@ -36,6 +36,9 @@ const md = markdownIt({
   level: 2
 }).use(markdownItAttrs)
 
+// Cloudflare Pages uudelleenohjaa .html-päätteiset osoitteet päätteettömiin.
+export const julkinenOsoite = (url) => url.replace(/\.html$/, "");
+
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(eleventyNavigationPlugin);
   eleventyConfig.addPlugin(rss);
@@ -54,6 +57,8 @@ export default function (eleventyConfig) {
     writeFileSync(`${directories.output}css/${nimi}`, css);
   });
   eleventyConfig.addWatchTarget("css/tyyli.css");
+
+  eleventyConfig.addFilter("julkinenOsoite", julkinenOsoite);
 
   eleventyConfig.addDataExtension("yaml", yaml.load);
   eleventyConfig.addFilter("markdownify", (x) => {
